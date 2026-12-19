@@ -1,0 +1,14 @@
+
+import requests
+
+api_url = "http://127.0.0.1:8000/create_person"
+
+person_data = {
+    "name": "Donjeta",
+    "age": 26
+}
+
+response = requests.post(api_url, json=person_data)
+
+print("Response:", response.json())
+print("Response Code:", response.status_code)
